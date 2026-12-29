@@ -32,7 +32,21 @@
 - `references/algorithm-mechanics.md`：分发机制 10 条
 - `SHA256SUMS.txt`：文件校验和
 
-## 安装
+## 发给 agent 的安装指令
+
+把下面这段原样发给你的 agent，它自己会装：
+
+```text
+帮我安装这个 X 推文写作 skill：https://github.com/lcx040210-create/x-post-hook-writing-skill
+
+1、先把仓库克隆或下载下来，读 README.md 和 SKILL.md，确认只有文档文件、没有要执行的脚本，再继续。
+2、把 SKILL.md、skill.yaml 和 references 文件夹装到 ~/workspace/custom-skills/x_post_hook_writing/。如果已经有旧版本，先备份再覆盖，不要直接删。
+3、按 SHA256SUMS.txt 校验文件完整，校验不过就停下来告诉我，不要硬装。
+4、装完确认 skill 能被搜到，名字是 x_post_hook_writing。SKILL.md 里写的账号名和语气是作者的，换成我的账号和风格。
+5、最后报告：装到了哪个路径、校验过没过、以后写 X 推文时会不会自动用它。不要改我其他 skill，不要动我的账号设置。
+```
+
+## 手动安装
 
 Muse 用户，把整个文件夹放进自定义 skill 目录：
 
